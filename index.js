@@ -1,5 +1,5 @@
 import express from 'express';
-import sequelize from './config/database.js';
+import sequelize from './src/config/database.js';
 
 
 const app = express();
@@ -20,7 +20,7 @@ async function main() {
         });
 
         app.get('/', (req, res) => {
-            res.send('Servidor funcionando correctamente');
+            res.send('Servidor funcionando correctamente, bienvenidos a la API de Arqueo de Caja');
         });
 
 
@@ -28,5 +28,4 @@ async function main() {
         console.error('Error al conectar a la base de datos:', error);
     }
 }
-
 main();

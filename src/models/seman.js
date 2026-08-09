@@ -1,5 +1,5 @@
 import { DataTypes } from 'sequelize';
-import sequelize from '../config/database.js';
+import sequelize from '../src/config/database.js';
 
 const semana = sequelize.define('Semana', {
     id: {
